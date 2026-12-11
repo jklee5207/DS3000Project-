@@ -1,0 +1,3 @@
+,n,ended_early,roc_auc,avg_precision,base_rate
+Female-specific,542.0,69.0,0.677,0.207,0.127
+Male-specific,236.0,29.0,0.635,0.162,0.123

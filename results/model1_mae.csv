@@ -1,0 +1,7 @@
+,,n,model_mae,phase_median_mae
+enrollment,All trials,725.0,0.854,0.922
+enrollment,Female-specific,517.0,0.824,0.859
+enrollment,Male-specific,208.0,0.928,1.079
+duration,All trials,724.0,0.713,0.772
+duration,Female-specific,495.0,0.701,0.773
+duration,Male-specific,229.0,0.739,0.769
